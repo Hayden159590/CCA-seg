@@ -32,3 +32,8 @@ Install these dependencies using:
 
 ```bash
 pip install -r requirements.txt
+
+## Notes
+
+Connected component analysis is applied after CNN prediction to refine masks.
+
