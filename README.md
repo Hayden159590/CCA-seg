@@ -37,3 +37,7 @@ pip install -r requirements.txt
 
 Connected component analysis is applied after CNN prediction to refine masks.
 
+## License
+
+Research and educational use.
+
